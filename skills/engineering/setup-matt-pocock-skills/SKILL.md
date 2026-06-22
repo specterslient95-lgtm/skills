@@ -112,13 +112,15 @@ The block:
 [one-line summary of layout — "single-context" or "multi-context"]. See `docs/agents/domain.md`.
 ```
 
-Then write the three docs files using the seed templates in this skill folder as a starting point:
+Then write the three `docs/agents/*.md` files using the seed templates in this skill folder as a starting point. Pick the `issue-tracker-*.md` variant that matches the user's earlier choice and copy it to `docs/agents/issue-tracker.md`; then copy `triage-labels.md` and `domain.md` to their `docs/agents/` counterparts.
 
-- [issue-tracker-github.md](./issue-tracker-github.md) — GitHub issue tracker
-- [issue-tracker-gitlab.md](./issue-tracker-gitlab.md) — GitLab issue tracker
-- [issue-tracker-local.md](./issue-tracker-local.md) — local-markdown issue tracker
-- [triage-labels.md](./triage-labels.md) — label mapping
-- [domain.md](./domain.md) — domain doc consumer rules + layout
+Seed templates available in this skill folder:
+
+- [issue-tracker-github.md](./issue-tracker-github.md) — use if the user chose GitHub
+- [issue-tracker-gitlab.md](./issue-tracker-gitlab.md) — use if the user chose GitLab
+- [issue-tracker-local.md](./issue-tracker-local.md) — use if the user chose local
+- [triage-labels.md](./triage-labels.md) — label mapping (always copied)
+- [domain.md](./domain.md) — domain doc consumer rules + layout (always copied)
 
 For "other" issue trackers, write `docs/agents/issue-tracker.md` from scratch using the user's description.
 
